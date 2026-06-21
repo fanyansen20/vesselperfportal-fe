@@ -1,0 +1,22 @@
+.close-btn-chart-settings {
+    height: 0 !important;
+}
+
+.btn-overlay-anchor {
+    anchor-name: --chart-settings-overlay;
+}
+
+.chart-settings-overlay {
+    position-anchor: --chart-settings-overlay;
+    position-area: inline-end span-block-end;
+    position-try-fallbacks:
+        top,
+        top right,
+        right,
+        bottom,
+        left,
+        bottom left,
+        bottom right,
+        inline-end,
+        span-block-end;
+}

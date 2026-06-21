@@ -1,0 +1,295 @@
+.dark-theme {
+    p,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    span,
+    label,
+    button,
+    input,
+    select,
+    textarea,
+    /* div, */
+    a,
+    li,
+    ul,
+    ol {
+        color: var(--loglines-white);
+        border-color: #5b5b5b;
+    }
+
+    button:hover {
+        color: var(--loglines-gray-v3);
+        border-color: #5b5b5b;
+    }
+
+    body {
+        background-color: #282828 !important;
+    }
+
+    div:not(.css-dksg2f-control) {
+        color: var(--loglines-white);
+        border-color: #5b5b5b;
+    }
+
+    input {
+        color: var(--loglines-white) !important;
+        border-color: var(--yansen-gray-v2) !important;
+        background-color: #282828;
+    }
+
+    button {
+        background-color: #282828;
+        border-color: #c1c9da;
+    }
+
+    button:hover {
+        color: var(--yansen-gray-v2) !important;
+        background-color: #6c85a0 !important;
+    }
+    button:disabled {
+        color: var(--yansen-gray-v3) !important;
+        background-color: #3e3e3e !important;
+        border-color: var(--yansen-gray-v3) !important;
+
+        div,
+        span {
+            color: var(--yansen-gray-v3) !important;
+        }
+    }
+
+    .disabled {
+        opacity: 0.5;
+        cursor: no-drop;
+    }
+
+    /* Header */
+    .themes-header {
+        background-color: #3e3e3e !important;
+    }
+    .themes-header-profile {
+        background-color: #282828;
+        border-color: #c1c9da;
+    }
+
+    .inactive .bottom-line {
+        background-color: #282828 !important;
+    }
+
+    /* Sidebar Menu */
+    .themes-sidebar {
+        background-color: #282828;
+    }
+    .themes-menu {
+        color: #bebebe;
+        background-color: #282828;
+    }
+    .themes-menu > div {
+        color: #bebebe;
+    }
+    .themes-menu:hover {
+        background-color: var(--yansen-gray-v7);
+    }
+
+    /* Logistical Content */
+    .logistical-content {
+        background-color: #282828;
+    }
+
+    .container-global {
+        background-color: #282828;
+    }
+    .spinner-container {
+        background-color: #282828;
+    }
+    .vessel-score-details {
+        div {
+            border-color: #c1c9da;
+        }
+    }
+    .css-empity-result-container {
+        background-color: #282828 !important;
+    }
+
+    /* Dropdown */
+    .dropdownParent-style {
+        background-color: #282828;
+
+        div:not(.css-dksg2f-control) {
+            background-color: #282828;
+            border-color: var(--yansen-gray-v2) !important;
+        }
+
+        .css-dksg2f-control {
+            background-color: #282828;
+        }
+
+        input {
+            color: var(--loglines-white) !important;
+        }
+
+        .css-19bb58m {
+            background-color: unset !important;
+        }
+
+        /* Set Color For Error Dropdown Styles */
+        label:has(.css-dropdown-label-div > .themes-text-red-v3)
+            + .css-b62m3t-container {
+            .css-dksg2f-control {
+                border-color: #d45c74 !important;
+            }
+        }
+    }
+    .css-dropdown-label-div {
+        p {
+            color: var(--loglines-white) !important;
+        }
+    }
+
+    /* Option Style */
+    .css-1bqsb3a-option:hover {
+        color: #c1c9da !important;
+        background-color: #6c85a0 !important;
+        div {
+            background-color: #6c85a0 !important;
+        }
+    }
+
+    /* Selected Option Style */
+    .css-fnw5du-option {
+        background-color: #5b5b5b !important;
+        div {
+            background-color: #5b5b5b !important;
+        }
+    }
+    .css-fnw5du-option:hover {
+        color: #c1c9da !important;
+        background-color: #6c85a0 !important;
+        div {
+            background-color: #6c85a0 !important;
+        }
+    }
+
+    .themes-text-red-v3 {
+        color: #d45c74 !important;
+    }
+
+    /* Input */
+    .css-input-container {
+        div {
+            background-color: #282828 !important;
+        }
+
+        div > input:disabled {
+            cursor: no-drop;
+            background-color: #282828 !important;
+        }
+    }
+
+    .css-input-container:has(div > input:disabled) {
+        opacity: 0.5;
+    }
+
+    .css-input-label-div {
+        p {
+            color: var(--loglines-white) !important;
+        }
+    }
+
+    /* Button */
+    .loglines-button {
+        background-color: #282828;
+    }
+
+    /* Table */
+    table {
+        background-color: #282828 !important;
+
+        /* td {
+            background-color: #282828 !important;
+        } */
+
+        /* td:hover {
+            background-color: var(--yansen-gray-v4) !important;
+        } */
+
+        tr {
+            background-color: #282828 !important;
+            border-color: #5b5b5b !important;
+        }
+
+        .tr-master:hover {
+            .td-master {
+                background-color: var(--loglines-gray-v4) !important;
+            }
+        }
+
+        tr:hover {
+            background-color: var(--yansen-gray-v4) !important;
+        }
+
+        .thead-master .tr-master {
+            border-top-width: 0px !important;
+            border-bottom-width: 1px !important;
+            box-shadow: inset 0 -1px 0 #5b5b5b !important;
+        }
+
+        .thead-master {
+            background-color: #282828 !important;
+        }
+        .th-master {
+            background-color: #282828 !important;
+        }
+        .th-expandable {
+            background-color: #282828 !important;
+        }
+    }
+
+    .sort-button .ri-subtract-line {
+        color: var(--loglines-white);
+    }
+    .sort-button .ri-arrow-down-s-line {
+        color: var(--loglines-white);
+    }
+    .sort-button .ri-arrow-up-s-line {
+        color: var(--loglines-white);
+    }
+
+    /* Menu Overlay */
+    .overlay {
+        button:disabled {
+            opacity: 0.5;
+            cursor: no-drop;
+        }
+    }
+
+    .themes-status-brand.active span,
+    .themes-status-brand.active span:hover {
+        background-color: var(--loglines-white);
+        color: #484848;
+    }
+    .themes-status-brand span {
+        background-color: #5b5b5b;
+        color: #bebebe;
+    }
+
+    .themes-bg-chalkwhite-v3 {
+        background-color: #3a3a3a;
+    }
+    .themes-text-yansen-leafgreen-v6 {
+        color: var(--yansen-leafgreen-v6) !important;
+    }
+    .themes-text-yansen-yellow-v6 {
+        color: var(--yansen-yellow-v6) !important;
+    }
+    .themes-text-yansen-burnorange-v6 {
+        color: var(--yansen-burnorange-v6) !important;
+    }
+
+    .themes-text-hover-brand-v4 {
+        color: white !important;
+    }
+}

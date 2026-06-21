@@ -1,0 +1,4 @@
+.css-loglines-button {
+    @apply !h-[40px] text-size-S;
+    @apply 3k:!h-[50px] 3k:text-size-MS;
+}
